@@ -1,0 +1,14 @@
+
+model:
+  module: "STCrossTransformer"
+  class: "STCrossTransformer"
+  params:
+    num_classes: 101
+    img_size: 56
+    patch_size: 16 
+    embed_dim: 768
+    depth : 12
+    num_heads: 12
+    mlp_ratio: 4
+    qkv_bias: True
+    composition: False

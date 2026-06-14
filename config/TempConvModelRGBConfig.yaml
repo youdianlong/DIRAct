@@ -1,0 +1,14 @@
+
+model:
+  module: "TempConvModel_RGB"
+  class: "Model"
+  params:
+    projection_dim: 64
+    hidden_dim: [128,256,512]
+    num_class: 51 
+    in_channel: 3
+    dropout: 0.5
+    get_feature: True
+#    get_feature: True
+
+

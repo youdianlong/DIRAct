@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+build/
+dist/
+
+# =========================
+# Virtual environment
+# =========================
+.env
+.venv
+venv/
+env/
+
+# =========================
+# Training logs & checkpoints
+# =========================
+*.pth
+*.pt
+*.ckpt
+runs/
+checkpoints/
+logs/
+events.out.tfevents*
+*.log
+
+# =========================
+# Distributed / Elastic temp
+# =========================
+torchelastic_*
+pymp-*
+
+# =========================
+# Dataset & data
+# =========================
+datasets/
+*.zip
+*.tar
+*.gz
+
+# =========================
+# IDE / Editor
+# =========================
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# =========================
+# Backup files
+# =========================
+*.bak
+*.bak_
+*.old
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary scripts output
+# =========================
+*.txt
+*.csv
+*.json
+
+# =========================
+# Experiment artifacts
+# =========================
+feature_vis/
+
+detector/
